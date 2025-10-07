@@ -1,0 +1,235 @@
+body{
+    background-color: rgb(68, 62, 62);
+    color: white;
+}
+.top{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: black;
+    z-index: 1;
+    display: flex;
+}
+header{
+    flex-grow: 1;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-end;
+}
+nav li{
+    width: 100px;
+}
+nav li a{
+    display: inline-block;
+    color: #2C3E50;
+    text-align: center;
+    background-color: #333;
+    margin: 0;
+    padding: 30px;
+    text-decoration: none;
+}
+li a:hover{
+    color: black;
+    background-color: #D9BCA3;
+}
+.first{
+    position: relative;
+    top: 0;
+}
+.first img{
+    margin: 0;
+    width: 100%;
+}
+.bit{
+    position: absolute;
+    top: 200px;
+    left: 500px;
+    padding: 20px;
+    margin: 0;
+    background-color: rgb(105, 97, 97);
+    text-align: center;
+    border-radius: 10px;
+}
+.bit a{
+    text-decoration: none;
+    color: beige;
+    font-size: 20px;
+}
+.bit a:hover{
+    color: #D9BCA3;
+    text-decoration: none;
+}
+main{
+    background-color: #2C3E50;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+main img{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+}
+.main{
+    display: flex;
+}
+.one{
+    flex-grow: 1;
+}
+.two{
+    flex-grow: 1;
+}
+article{
+    background-color: #2C3E50;
+    padding: 10px;
+    margin: 10px 0;
+    color: black;
+}
+article h2{
+    background-color: #2C3E50;
+    text-align: center;
+}
+.box{
+    display: flex;
+    background-color: #2C3E50;
+    flex-wrap: wrap;
+}
+.box img{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    border-radius: 20px;
+}
+.products{
+    flex-grow: 1;
+}
+.piom{
+    display: flex;
+    background-color: #2C3E50;
+}
+.contact{
+    margin: 0;
+    padding: 20px;
+    background-color: #2C3E50;
+    color: black;
+}
+.contact h2{
+    text-align: center;
+}
+.mail{
+    display: flex;
+    flex-grow: 1;
+}
+footer{
+    height: 30px;
+    padding: 10px;
+    background-color: #333;
+    text-align: center;
+    color: black;
+}
+
+
+@media screen and (max-width: 700px){
+    body{
+    background-color: rgb(68, 62, 62);
+    color: white;
+    
+}
+    .bit{
+    position: absolute;
+    top: 95px;
+    left: 180px;
+    padding: 0px;
+    margin: 0;
+    background-color: rgb(105, 97, 97);
+    text-align: center;
+    border-radius: 10px;
+}
+.bit a{
+    text-decoration: none;
+    color: beige;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+nav li a{
+    display: inline-block;
+    color: #2C3E50;
+    text-align: center;
+    background-color: #333;
+    margin: 0;
+    padding: 10px;
+    text-decoration: none;
+    flex-wrap: wrap;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+}
+@media screen and (max-width: 500px){
+    body{
+    background-color: rgb(68, 62, 62);
+    color: white;
+    font-size: 10px;
+}
+.top{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background-color: #333;
+    color: black;
+    z-index: 1;
+    display: flex;
+    flex-flow: column;
+}
+h1{
+    font-size: 20px;
+}
+    .bit{
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    padding: 0px;
+    margin: 0;
+    background-color: rgb(105, 97, 97);
+    text-align: center;
+    border-radius: 0;
+}
+.bit a{
+    text-decoration: none;
+    color: beige;
+    font-size: 10px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    flex-flow: row;
+    flex-grow: 1;
+}
+nav li a{
+    display: block;
+    color: #2C3E50;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+}
